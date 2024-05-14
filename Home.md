@@ -1,7 +1,11 @@
-Welcome to the traduction_ffxi wiki!
+Bienvenue dans le wiki traduction_ffxi!
 
 La décompilation, la correction, et la recompilation se fait avec ce petit programme. Merci a InoUno pour ce qu'il a fait. Sans lui, cette traduction se serait pas devenu possible.
+
 https://github.com/InoUno/xi-tinkerer
 
 Pour les traductions, j'utilise ce traducteur qui est cependant bien plus satisfaisant que Google traduction. Cependant, attention au code YAML qui ne doit pas être traduit!
+
 https://www.deepl.com/fr/translator#en/fr/It%20is%20time%20to%20reveal%20your%20true%20identity!%0A%20%20%20%20Ullegore!%24%7Bprompt%7D
+
+
