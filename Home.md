@@ -4,7 +4,7 @@ La décompilation, la correction, et la recompilation se fait avec ce petit prog
 
 https://github.com/InoUno/xi-tinkerer
 
-Pour les traductions, j'utilise ce traducteur qui est cependant bien plus satisfaisant que Google traduction. Cependant, attention au code YAML qui ne doit pas être traduit!
+Pour les traductions, j'utilise ce traducteur qui est bien plus satisfaisant que Google traduction. Cependant, (satisfaisant dans le sens moins con ^^. Merci l'IA. Attention au code YAML qui ne doit pas être traduit! Malgré que ca soit une IA, ça reste une stupide machine. 
 
 https://www.deepl.com/fr/translator#en/fr/It%20is%20time%20to%20reveal%20your%20true%20identity!%0A%20%20%20%20Ullegore!%24%7Bprompt%7D
 
