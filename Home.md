@@ -1,6 +1,3 @@
-Voici la version corrigée de votre texte :
-
----
 
 Bienvenue sur le wiki traduction_ffxi !
 
@@ -22,6 +19,3 @@ J'utilise aussi Notepad++ pour effectuer et corriger mes traductions.
 
 Ces traductions sont faites pour les fans du jeu et essentiellement pour combler la lacune de S.E d'avoir arrêté la version française.
 
----
-
-J'ai corrigé les fautes d'orthographe, les tournures de phrases et les liens pour qu'ils soient plus clairs et professionnels.
