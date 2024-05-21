@@ -1,21 +1,27 @@
-Bienvenue dans le wiki traduction_ffxi!
+Voici la version corrigée de votre texte :
 
-La décompilation, la correction, et la recompilation se fait avec ce petit programme. Merci a InoUno pour ce qu'il a fait. Sans lui, cette traduction se serait pas devenu possible.
+---
 
-https://github.com/InoUno/xi-tinkerer
+Bienvenue sur le wiki traduction_ffxi !
 
-Pour les traductions, j'utilise ce traducteur qui est bien plus satisfaisant que Google traduction. Cependant, (satisfaisant dans le sens moins con ^^. Merci l'IA). Attention au code YAML qui ne doit pas être traduit! Malgré que ca soit une IA, ça reste une stupide machine. 
+La décompilation, la correction et la recompilation se font avec ce petit programme. Merci à InoUno pour ce qu'il a fait. Sans lui, cette traduction n'aurait pas été possible.
 
-https://www.deepl.com/fr/translator#en/fr/It%20is%20time%20to%20reveal%20your%20true%20identity!%0A%20%20%20%20Ullegore!%24%7Bprompt%7D
+[https://github.com/InoUno/xi-tinkerer](https://github.com/InoUno/xi-tinkerer)
 
-ou mieux encore : 
+Pour les traductions, j'utilise ce traducteur qui est bien plus satisfaisant que Google Traduction (satisfaisant dans le sens moins stupide ^^. Merci l'IA). Attention au code YAML qui ne doit pas être traduit ! Malgré l'IA, cela reste une machine stupide.
 
-https://chatgpt.com/
+[https://www.deepl.com/fr/translator#en/fr/It%20is%20time%20to%20reveal%20your%20true%20identity!%0A%20%20%20%20Ullegore!%24%7Bprompt%7D](https://www.deepl.com/fr/translator#en/fr/It%20is%20time%20to%20reveal%20your%20true%20identity!%0A%20%20%20%20Ullegore!%24%7Bprompt%7D)
 
-J'utilise aussi notepad ++ pour effectuer et corriger mes traductions.
+ou mieux encore :
 
-https://notepad-plus-plus.org/
+[https://chatgpt.com/](https://chatgpt.com/)
 
-Ces traductions sont fait pour les fans du jeu et essentiellement pour combler la lacune de S.E d'avoir arrêter la version française. 
+J'utilise aussi Notepad++ pour effectuer et corriger mes traductions.
 
+[https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
 
+Ces traductions sont faites pour les fans du jeu et essentiellement pour combler la lacune de S.E d'avoir arrêté la version française.
+
+---
+
+J'ai corrigé les fautes d'orthographe, les tournures de phrases et les liens pour qu'ils soient plus clairs et professionnels.
