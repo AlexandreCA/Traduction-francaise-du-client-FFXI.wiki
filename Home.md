@@ -8,6 +8,10 @@ Pour les traductions, j'utilise ce traducteur qui est bien plus satisfaisant que
 
 https://www.deepl.com/fr/translator#en/fr/It%20is%20time%20to%20reveal%20your%20true%20identity!%0A%20%20%20%20Ullegore!%24%7Bprompt%7D
 
+ou mieux encore : 
+
+https://chatgpt.com/
+
 J'utilise aussi notepad ++ pour effectuer et corriger mes traductions.
 
 https://notepad-plus-plus.org/
