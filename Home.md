@@ -30,32 +30,3 @@ J'utilise aussi Notepad++ pour effectuer et corriger mes traductions.
 [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
 ___________________________________________________________________________________________________________________________________________________
 
-**CE QUI EST FINI ET CE QUI RESTE A FAIRE:*
-String tables:
-[ability_descriptions.yml]
-[ability_names.yml]
-[area_names.yml]
-[````area_names_alt.yml]
-[weather_types.yml]
-[area_names_alt.yml]
-[character_select.yml]
-[chat_filter_types.yml]
-[day_names.yml]
-[directions.yml]
-[equipment_locations.yml]
-[ingame_messages1.yml]
-[job_names.yml]
-[key_items.yml]
-[menu_items_description.yml]
-[menu_items_text.yml]
-[misc1.yml]
-[misc2.yml]
-[moon_phases.yml]
-[race_names.yml]
-[region_names.yml]
-[spell_descriptions.yml]
-[spell_names.yml]
-[status_info.yml]
-[status_names.yml]
-[titles.yml]
-[weather_types.yml]
