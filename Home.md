@@ -4,7 +4,7 @@ ____________________________________
 
 **A propos de ce projet.**
 
-C'est pour combler la lacune de S.E d'avoir arrêté le service en français. Jouer à un jeu qui n'est pas écrit dans ma langue, même si c'est en anglais, n'est pas plus gratifiant que de le lire dans ma langue maternelle. Surtout quand il s'agit de l'histoire. On ne demande pas de survoler tout bêtement l'histoire pour la comprendre, ce n'est pas le but et par-dessus tout, ce n'est pas tout le monde qui peut se dire bilingue.
+C'est pour combler la lacune de S.E d'avoir arrêté le service en français. Jouer à un jeu qui n'est pas écrit dans ma langue, même si c'est en anglais, n'est pas aussi gratifiant que de le lire dans ma langue maternelle. Surtout quand il s'agit de l'histoire. On ne demande pas de survoler tout bêtement l'histoire pour la comprendre, ce n'est pas le but et par-dessus tout, ce n'est pas tout le monde qui peut se dire bilingue.
 
 Dans tous les cas, c'est ainsi qu'est venue l'envie, puis enfin la concrétisation de ce projet de traduire FINAL FANTASY XI. Je ne le cacherai pas, le but premier de la traduction est de fournir le client en français pour moi à la base, et pour mon serveur privé. Vu l'ampleur du travail à effectuer et le temps que cela me prend, la logique veut que si nous divisons le travail en groupe, tout le monde gagne à avoir une traduction. C'est ainsi que le projet est devenu communautaire. 
 
