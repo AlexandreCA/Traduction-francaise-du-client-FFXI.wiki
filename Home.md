@@ -10,9 +10,9 @@ Dans tous les cas, c'est ainsi qu'est venue l'envie, puis enfin la concrétisati
 
 Le projet est figé sur la version client d'**avril 2024** et c'est fait exprès. S.E continue à émettre des mises à jour mensuelles qui perturbent les traductions à chaque fois. C'est infernal pour une seule personne car je n'ai clairement pas le temps de suivre, et de toute manière, il faut une base, donc la version d'avril 2024 devient cette base. Apres avoir fini la traduction de cette version, il est possible de continuer a mettre a jour les traductions du client avec les futures mises à jour. 
 
-Pour les utilisateurs du serveur HorizonXI, je propose les fichiers .DAT a traduire de leur client.
+Pour les utilisateurs du **serveur HorizonXI**, je propose les fichiers .DAT a traduire de leur client.
 
-Pour les questions, des idées, les envies, etc.. Venez parler dans la section Discussions.
+Pour les questions, des idées, les envies, etc.. Venez parler dans la section **Discussions**.
 
 **Remerciements & Outils Utilisés**
 ___________________________________
