@@ -12,7 +12,7 @@ Le projet est figé sur la version client d'**avril 2024** et c'est fait exprès
 
 Pour les utilisateurs du serveur HorizonXI, je propose les fichiers .DAT a traduire de leur client.
 
-Pour les questions, des idées, une envies, etc.. Venez parler dans la section Discussions.
+Pour les questions, des idées, les envies, etc.. Venez parler dans la section Discussions.
 
 **Remerciements & Outils Utilisés**
 ___________________________________
