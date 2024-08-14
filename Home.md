@@ -28,5 +28,7 @@ ChatGPT pour les traductions.
 J'utilise aussi Notepad++ pour effectuer et corriger mes traductions.
 
 [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
+
+L'extension Compare pour différencier et réadapter le .DAT quand S.E fait une mise a jour de son client. 
 ___________________________________________________________________________________________________________________________________________________
 
