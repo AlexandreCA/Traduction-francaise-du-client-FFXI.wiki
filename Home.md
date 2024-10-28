@@ -30,7 +30,10 @@ J'utilise aussi Notepad++ pour effectuer et corriger mes traductions.
 
 L'extension Compare pour différencier et réadapter le .DAT quand S.E fait une mise a jour de son client. 
 ___________________________________________________________________________________________________________________________________________________
+Tester ces traductions et aussi se détendre...
 
 La traduction sert **UNIQUEMENT** pour le serveur Vanadiel XI, dont vous pourrez retrouver le client a ce lien: https://drive.google.com/file/d/129ySM097VS6Togdt2M53giaGU3BB6158/view?usp=sharing
+
+L'adresse de connexion est : vanadielxi.ddns.net
 
 Si vous avez des questions au sujet de ce client et son utilisation, n'hésitez pas a poser des questions dans la section Discussions.
