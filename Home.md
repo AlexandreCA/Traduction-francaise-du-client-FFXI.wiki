@@ -8,7 +8,7 @@ C'est pour combler la lacune de S.E d'avoir arrêté le service en français. Jo
 
 Dans tous les cas, c'est ainsi qu'est venue l'envie, puis enfin la concrétisation de ce projet de traduire FINAL FANTASY XI. Vu l'ampleur du travail à effectuer et le temps que cela me prend, la logique veut que si nous divisons le travail en groupe, tout le monde gagne à avoir une traduction. C'est ainsi que le projet est devenu communautaire. 
 
-Le projet est figé sur la version client d'**octobre 2024** et c'est fait exprès. S.E continue à émettre des mises à jour mensuelles qui perturbent les traductions à chaque fois. C'est infernal pour une seule personne car je n'ai clairement pas le temps de suivre, et de toute manière, il faut une base, donc la version d'octobre 2024 devient cette base. 
+Le projet est figé sur la version client d'**octobre 2024** et c'est fait exprès. S.E continue à émettre des mises à jour mensuelles qui perturbent les traductions à chaque fois. C'est infernal pour une seule personne car je n'ai clairement pas le temps de suivre. De plus, cette traduction devient officielement le client du serveur Vanadiel XI.
 
 
 Pour les questions, des idées, les envies, etc.. Venez parler dans la section **Discussions**.
