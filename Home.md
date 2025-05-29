@@ -20,9 +20,9 @@ ___________________________________
 
 [https://github.com/InoUno/xi-tinkerer](https://github.com/InoUno/xi-tinkerer)
 
-ChatGPT pour les traductions.
+Grok pour les traductions.
 
-[https://chatgpt.com/](https://chatgpt.com/)
+(https://grok.com/)
 
 J'utilise aussi Notepad++ pour effectuer et corriger mes traductions.
 
